@@ -1,0 +1,17 @@
+{
+  "name": "sec-threat-modeling-stride",
+  "displayName": "Systematic Architecture Threat Modeling Using STRIDE (Mô hình hóa mối đe dọa kiến trúc có hệ thống theo STRIDE)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-threat-modeling-stride",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Systematic Architecture Threat Modeling Using STRIDE | Mô hình hóa mối đe dọa kiến trúc có hệ thống theo STRIDE - Thực hiện threat modeling kiến trúc phần mềm theo phương pháp STRIDE",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-threat-modeling-stride (Mô hình hóa mối đe dọa kiến trúc có hệ thống theo STRIDE) to my current task",
+    "Validate inputs and checklist for sec-threat-modeling-stride"
+  ]
+}
